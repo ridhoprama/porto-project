@@ -1,0 +1,6 @@
+{
+  "name": "Portofolio Digital & CMS",
+  "description": "Website portofolio modern dengan CMS pribadi untuk manajemen profil, karya, dan blog. Dibangun dengan React, Tailwind CSS, Express, dan SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
